@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="docs/readme-wordmark-light.svg#gh-light-mode-only"><img src="docs/readme-wordmark-light.svg#gh-light-mode-only" alt="LIVEINPASSION" width="600"></a><a href="docs/readme-wordmark-dark.svg#gh-dark-mode-only"><img src="docs/readme-wordmark-dark.svg#gh-dark-mode-only" alt="LIVEINPASSION" width="600"></a>
+<img src="docs/readme-wordmark-adaptive.svg" alt="LIVEINPASSION" width="600">
 
 <br>
 
@@ -12,6 +12,6 @@
 
 ---
 
-<a href="docs/readme-echoes-footer-light.svg#gh-light-mode-only"><img src="docs/readme-echoes-footer-light.svg#gh-light-mode-only" alt="LIVEINPASSION. Be Brave. Be Genuine. Be Humble. © 2026 LIVE IN PASSION. Vincent Waylon Huang." width="320"></a><a href="docs/readme-echoes-footer-dark.svg#gh-dark-mode-only"><img src="docs/readme-echoes-footer-dark.svg#gh-dark-mode-only" alt="LIVEINPASSION. Be Brave. Be Genuine. Be Humble. © 2026 LIVE IN PASSION. Vincent Waylon Huang." width="320"></a>
+<img src="docs/readme-echoes-footer-adaptive.svg" alt="LIVEINPASSION. Be Brave. Be Genuine. Be Humble. © 2026 LIVE IN PASSION. Vincent Waylon Huang." width="320">
 
 </div>
